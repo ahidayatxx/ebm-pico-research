@@ -193,6 +193,21 @@ Located in `reference/` directory:
 - **`pico_guidelines.md`** - PICO framework guidelines
 - **`medical_specialties.yaml`** - Search year range rules by specialty
 
+### Example Outputs
+
+Located in `examples/` directory:
+
+- **`stroke-vte-prophylaxis-lmwh-vs-ufh-ebm-analysis.md`** - Complete EBM analysis for stroke VTE prophylaxis (cardiovascular)
+- **`iliotibial-band-syndrome-treatment-modalities-ebm-analysis.md`** - Complete EBM analysis for ITBS treatment (sports medicine)
+
+These examples demonstrate the full output format including:
+- PICO framework analysis
+- Evidence pyramid classification
+- Critical evidence tables with JBI quality scores
+- Clinical bottom line and recommendations
+- Practical considerations and guideline alignment
+- APA 7th edition references
+
 ## MCP Tools Required
 
 - **`mcp__MCP_DOCKER__search_pubmed`** - Primary PubMed search
@@ -307,11 +322,12 @@ This skill works well with:
 
 ## Version Information
 
-- **Version**: 1.1.0
-- **Last Updated**: January 2025
+- **Version**: 1.2.0
+- **Last Updated**: January 2026
 - **Dependencies**: MCP PubMed tools, Python 3.7+
 - **Author**: Claude Code Skills Factory
 - **Changes**:
+  - v1.2.0: Added example outputs demonstrating complete EBM analysis workflow
   - v1.1.0: Added markdown file output functionality
   - v1.0.0: Initial release
 
